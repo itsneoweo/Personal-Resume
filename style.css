@@ -149,6 +149,12 @@ img {
 }
 
 @media screen and (max-width: 768px) {
+  section {
+    padding: 0;
+  }
+  .view-all {
+    padding: 0 10px;
+  }
   .writing-container {
     flex-direction: column;
   }
@@ -307,6 +313,8 @@ footer {
 @media screen and (max-width: 900px) {
   .content {
     margin: 0;
+    padding-left: 10px;
+    padding-right: 10px;
   }
   #side-bar {
     display: none;
